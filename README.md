@@ -202,4 +202,11 @@ kasir yang live tanpa satu baris kode pun berubah. Update = ubah di
   penolakan, bukan keberhasilan palsu.
 - `jejak_migration.sql` — bikin tabel `jejak` (siapa menginput apa) + RLS.
   Opsional: tanpa tabel ini app tetap jalan, jejaknya saja yang kosong.
+- `laporan_sheet_migration.sql` + `scripts/laporan-sheet.gs` — Google Sheet
+  laporan bulanan yang terisi sendiri dari app (tiap 5 menit dan saat dibuka).
+  Fungsi `laporan_sheet(kunci)` hanya membaca, dan hanya menjawab kunci yang
+  hash-nya terdaftar di `kunci_laporan`. Kunci tidak pernah masuk repo: skrip
+  di repo memakai placeholder `__KUNCI__`, versi berkunci hanya ada di Apps
+  Script milik sheet. Laporan mulai Desember 2026; catatan sebelumnya hanya
+  dipakai untuk saldo kas pembuka.
 - `public/manifest.webmanifest` — identitas app saat dipasang di layar utama

@@ -13,6 +13,7 @@
 --   7. peran_1_tandai_akun.sql   → pemilik keluar lalu masuk lagi
 --   8. peran_2_aturan.sql
 --   9. jejak_server_migration.sql
+--  10. laporan_sheet_migration.sql (+ daftarkan kunci, lihat isinya)
 -- Di project yang sudah berjalan, berkas ini tidak perlu dijalankan; isinya
 -- idempoten (create … if not exists), jadi aman kalau terlanjur.
 
